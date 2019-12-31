@@ -1,3 +1,3 @@
 # Releases:
 ## Pre-Alpha 0.001 (30 December 2019)
-* [Windows](docs/images/banner.jpg)
+* [Windows](https://drive.google.com/open?id=106jV9q9p418GD_a0IGGsV26ulWIloa1Q)
